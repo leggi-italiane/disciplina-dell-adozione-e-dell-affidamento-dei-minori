@@ -46,7 +46,6 @@
 - [Art. 36.](art-036.md)
 - [Art. 37.](art-037.md)
 - [Art. 38.](art-038.md)
-- [Art. 39.](art-039.md)
 - [CAPO II · DELL'ESPATRIO DI MINORI A SCOPO DI ADOZIONE](altro/chp_VII.md)
 - [Art. 40.](art-040.md)
 - [Art. 41.](art-041.md)
