@@ -93,7 +93,6 @@
 - [Art. 72-bis.](art-072-bis.md)
 - [Art. 73.](art-073.md)
 - [Art. 74.](art-074.md)
-- [Art. 75.](art-075.md)
 - [Art. 76.](art-076.md)
 - [Art. 77.](art-077.md)
 - [Art. 78.](art-078.md)
