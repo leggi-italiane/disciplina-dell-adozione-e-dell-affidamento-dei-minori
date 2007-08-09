@@ -49,7 +49,6 @@
 - [Art. 37.](art-037.md)
 - [Art. 37-bis.](art-037-bis.md)
 - [Art. 38.](art-038.md)
-- [Art. 39.](art-039.md)
 - [Art. 39-bis.](art-039-bis.md)
 - [Art. 39-ter.](art-039-ter.md)
 - [CAPO II · DELL'ESPATRIO DI MINORI A SCOPO DI ADOZIONE](altro/chp_VIII.md)
