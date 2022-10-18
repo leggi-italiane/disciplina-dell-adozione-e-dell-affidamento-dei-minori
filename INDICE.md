@@ -9,6 +9,7 @@
 - [Art. 3.](art-003.md)
 - [Art. 4.](art-004.md)
 - [Art. 5.](art-005.md)
+- [Art. 5-bis.](art-005-bis.md)
 - [TITOLO II · DELL'ADOZIONE CAPO I DISPOSIZIONI GENERALI](altro/chp_III.md)
 - [Art. 6.](art-006.md)
 - [Art. 7.](art-007.md)
