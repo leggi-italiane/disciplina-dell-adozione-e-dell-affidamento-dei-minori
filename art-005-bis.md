@@ -12,7 +12,7 @@ c) gli atti che possono essere compiuti dal soggetto collocatario del minore;
 
 d) gli atti che possono essere compiuti dai genitori;
 
-e) gli atti che possono essere compiuti dal curatore nominato ai sensi dell'articolo 333, secondo comma, del codice civile;
+e) gli atti che possono essere compiuti dal curatore nominato ai sensi dell'articolo 473-bis.7, secondo comma, del codice di procedura civile;
 
 f) i compiti affidati al servizio sociale ai sensi dell'articolo 5, comma 2;
 
@@ -20,7 +20,7 @@ g) la durata dell'affidamento, non superiore a ventiquattro mesi;
 
 h) la periodicita', non superiore a sei mesi, con la quale il servizio sociale riferisce all'autorita' giudiziaria che procede ovvero, in mancanza, al giudice tutelare sull'andamento degli interventi, sui rapporti mantenuti dal minore con i genitori, sull'attuazione del progetto predisposto dal tribunale.
 
-3. Il servizio sociale, nello svolgimento dei compiti a lui affidati e nell'adozione delle scelte a lui demandate, tiene conto delle indicazioni dei genitori che non siano stati dichiarati decaduti dalla responsabilita' genitoriale e del minore nonche', ove vi siano, del curatore e del curatore speciale.
+3. Il servizio sociale, nello svolgimento dei compiti a lui affidati e nell'adozione delle scelte a lui demandate, tiene conto delle indicazioni dei genitori che non siano stati dichiarati decaduti dalla responsabilita' genitoriale e del minore nonche', ove vi siano, del curatore, del curatore speciale e del collocatario.
 
 4. Entro quindici giorni dalla notifica del provvedimento il servizio sociale comunica il nominativo del responsabile dell'affidamento al tribunale, ai genitori, agli esercenti la responsabilita' genitoriale, al curatore se nominato e al soggetto collocatario.
 
